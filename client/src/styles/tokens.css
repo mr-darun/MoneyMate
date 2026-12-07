@@ -1,0 +1,72 @@
+/* MoneyMate Design Tokens — Light & Dark FinTech SaaS Palette */
+
+:root,
+[data-theme='light'] {
+  --mm-bg: #F6F8FC;
+  --mm-sidebar: #FFFFFF;
+  --mm-card: #FFFFFF;
+  --mm-card-hover: #F8FAFC;
+  --mm-elevated: #F1F5F9;
+
+  --mm-primary: #059669;
+  --mm-primary-hover: #047857;
+  --mm-primary-soft: rgba(5, 150, 105, 0.1);
+  --mm-primary-text: #065F46;
+
+  --mm-secondary: #6366F1;
+  --mm-secondary-hover: #4F46E5;
+  --mm-secondary-soft: rgba(99, 102, 241, 0.1);
+
+  --mm-text: #111827;
+  --mm-text-secondary: #334155;
+  --mm-muted: #64748B;
+
+  --mm-border: #E2E8F0;
+  --mm-border-strong: #CBD5E1;
+
+  --mm-success: #059669;
+  --mm-success-soft: rgba(5, 150, 105, 0.1);
+  --mm-warning: #D97706;
+  --mm-warning-soft: rgba(217, 119, 6, 0.12);
+  --mm-danger: #DC2626;
+  --mm-danger-soft: rgba(220, 38, 38, 0.1);
+
+  --mm-shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --mm-shadow-md: 0 4px 16px -2px rgba(15, 23, 42, 0.06);
+  --mm-shadow-lg: 0 12px 32px -4px rgba(15, 23, 42, 0.1);
+}
+
+[data-theme='dark'] {
+  --mm-bg: #0B1120;
+  --mm-sidebar: #111827;
+  --mm-card: #172033;
+  --mm-card-hover: #1E293B;
+  --mm-elevated: #1E293B;
+
+  --mm-primary: #10B981;
+  --mm-primary-hover: #059669;
+  --mm-primary-soft: rgba(16, 185, 129, 0.14);
+  --mm-primary-text: #6EE7B7;
+
+  --mm-secondary: #6366F1;
+  --mm-secondary-hover: #818CF8;
+  --mm-secondary-soft: rgba(99, 102, 241, 0.16);
+
+  --mm-text: #F8FAFC;
+  --mm-text-secondary: #CBD5E1;
+  --mm-muted: #94A3B8;
+
+  --mm-border: rgba(148, 163, 184, 0.14);
+  --mm-border-strong: rgba(148, 163, 184, 0.26);
+
+  --mm-success: #10B981;
+  --mm-success-soft: rgba(16, 185, 129, 0.14);
+  --mm-warning: #F59E0B;
+  --mm-warning-soft: rgba(245, 158, 11, 0.15);
+  --mm-danger: #EF4444;
+  --mm-danger-soft: rgba(239, 68, 68, 0.14);
+
+  --mm-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --mm-shadow-md: 0 6px 20px -2px rgba(0, 0, 0, 0.35);
+  --mm-shadow-lg: 0 16px 40px -4px rgba(0, 0, 0, 0.5);
+}
